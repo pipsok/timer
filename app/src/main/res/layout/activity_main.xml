@@ -20,6 +20,8 @@
         android:id="@+id/buttonStart"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:hapticFeedbackEnabled="true"
+        android:backgroundTint="#09E713"
         android:text="Start" />
 
     <Button
